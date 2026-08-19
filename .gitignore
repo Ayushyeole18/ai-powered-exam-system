@@ -1,0 +1,23 @@
+# Build output
+target/
+*.class
+sources.txt
+
+# Local DB credentials -- never commit real secrets
+src/main/resources/db.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
